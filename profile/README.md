@@ -11,6 +11,7 @@
   <a href="#-mesurer-limpact">Mesurer</a> ·
   <a href="#-auditer-et-piloter">Auditer</a> ·
   <a href="#️-concevoir-et-acheter">Concevoir</a> ·
+  <a href="#-protéger-ses-données-personnelles">Vie privée</a> ·
   <a href="#-savoirs-et-données">Savoirs</a> ·
   <a href="#-projets-partenaires">Partenaires</a> ·
   <a href="#-nos-référentiels-en-ligne">Référentiels</a> ·
@@ -53,6 +54,7 @@ Nos trois enjeux :
 | Évaluer et prioriser la démarche NR d’une organisation | [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) · [guide-maturite-parties-prenantes](https://github.com/Institut-du-Numerique-Responsable/guide-maturite-parties-prenantes) |
 | Rédiger un marché public numérique responsable | [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) |
 | Concevoir une architecture sobre | [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) |
+| Faire effacer vos données personnelles chez les courtiers en données | [libroubli](https://github.com/gridboy/libroubli) |
 
 ### Par thème
 
@@ -122,6 +124,16 @@ Filtrer les dépôts par sujet :
 | [**BP-AIR**](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) | Fiches de bonnes pratiques pour des architectures informatiques responsables |
 | [**clausier_nr_v2**](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) · [site](https://institutnr.org/clausier-numerique-ecoresponsable) | Sources du clausier numérique responsable v2, pour intégrer l’écoconception dans la commande publique |
 | [bw_camera](https://github.com/Institut-du-Numerique-Responsable/bw_camera) · [site](https://institut-du-numerique-responsable.github.io/bw_camera/) | Caméra virtuelle noir et blanc pour Linux (V4L2) : réduit la bande passante et l’énergie de la visioconférence. Compatible Teams, Chrome, Zoom, OBS |
+
+---
+
+## 🔐 Protéger ses données personnelles
+
+*Faites effacer vos données des fichiers des courtiers en données, au nom du RGPD et des lois américaines.*
+
+| Projet | Ce qu’il fait |
+|---|---|
+| [**libroubli**](https://github.com/gridboy/libroubli) | Commun numérique pour demander l’effacement de vos données personnelles. Un registre ouvert recense près de 500 courtiers en données. L’outil en ligne de commande choisit la loi applicable (RGPD, CCPA ou demande volontaire), rédige les lettres et les ouvre dans votre propre messagerie, puis suit les délais légaux et prépare les relances. Rien ne part sans votre confirmation, et l’outil laisse de côté les sites que vous voulez garder (LinkedIn, GitHub, registres d’entreprises). Python, licence EUPL v. 1.2 |
 
 ---
 
@@ -237,6 +249,7 @@ The **Institut du Numérique Responsable** (INR, Institute for Sustainable IT) i
 
 - **AI coding assistants**: eco-design skills and plugins for Claude Code ([green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude)), Codex ([green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex)), Mistral Vibe ([green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe)) and 11 assistants ([green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill)), plus a Claude Code plugin that writes performance integration tests checked by Perf Sentinel ([perf-sentinel-claude](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude)).
 - **Measurement**: carbon-aware performance anti-pattern detection ([perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel)), generative AI footprint ([eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia)), programming language energy benchmarks ([Energy-Languages](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages)).
+- **Privacy**: a digital common that sends GDPR, CCPA and voluntary erasure requests to nearly 500 data brokers from your own mailbox ([libroubli](https://github.com/gridboy/libroubli)).
 - **Audit**: RGESN web audit CLI ([nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli)) and maturity self-assessment ([GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR)).
 - **Partner projects**: [oPPTimiz](https://github.com/groupe-edf/oPPTimiz) by EDF (PowerPoint file size reduction).
 - **Reference frameworks**: [GR491](https://gr491.isit-europe.org) (responsible digital service design) and [RIA31](https://ref-ia.isit-europe.org) (responsible AI).
