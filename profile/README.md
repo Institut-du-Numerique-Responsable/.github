@@ -11,13 +11,10 @@
 </p>
 
 <p align="center">
-  <a href="#-ia-de-code-responsable">IA de code</a> ·
-  <a href="#-mesurer-limpact">Mesurer</a> ·
-  <a href="#-auditer-et-piloter">Auditer</a> ·
-  <a href="#-concevoir-et-acheter">Concevoir</a> ·
-  <a href="#-savoirs-et-données">Savoirs</a> ·
+  <a href="#-accès-rapide-par-besoin">Par besoin</a> ·
+  <a href="#-projets-par-catégorie">Par catégorie</a> ·
   <a href="#-partenaires">Partenaires</a> ·
-  <a href="#-référentiels">Référentiels</a> ·
+  <a href="#-référentiels-en-ligne">Référentiels</a> ·
   <a href="#-faq">FAQ</a> ·
   <a href="#-english">English</a>
 </p>
@@ -40,7 +37,7 @@ Nos trois enjeux :
 
 | Vous voulez… | Commencez par |
 |---|---|
-| Que votre assistant IA écrive du code sobre et accessible | Selon votre outil : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) (Claude Code) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) (Codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe) — ou [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) pour 11 assistants |
+| Que votre assistant IA écrive du code sobre et accessible | Selon votre outil : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) (Claude Code) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) (Codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe) — ou [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) pour 11 assistants · [green-sql](https://github.com/gridboy/green-sql) (SQL / SGBD) |
 | Auditer un site web (RGESN, accessibilité) | [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) |
 | Rédiger une déclaration d’accessibilité RGAA | [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | Détecter le gaspillage d’une application en production | [perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel) |
@@ -51,6 +48,7 @@ Nos trois enjeux :
 | Évaluer et prioriser la démarche NR d’une organisation | [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) · [guide-maturite-parties-prenantes](https://github.com/Institut-du-Numerique-Responsable/guide-maturite-parties-prenantes) |
 | Rédiger un marché public numérique responsable | [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) |
 | Concevoir une architecture sobre | [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) |
+| Faire effacer vos données personnelles chez les courtiers en données | [libroubli](https://github.com/gridboy/libroubli) |
 
 **Filtrer par thème** :
 [`rgesn`](https://github.com/orgs/Institut-du-Numerique-Responsable/repositories?q=topic%3Argesn) ·
@@ -68,7 +66,7 @@ Nos trois enjeux :
 ## 📦 Projets par catégorie
 
 <details open>
-<summary><strong>🤖 IA de code responsable</strong> — 7 projets</summary>
+<summary><strong>🤖 IA de code responsable</strong> — 8 projets</summary>
 
 Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons de l’installer :
 
@@ -87,6 +85,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 
 | Projet | Ce qu’il fait |
 |---|---|
+| [green-sql](https://github.com/gridboy/green-sql) | Skill d’écoconception pour la couche données, pour tous les assistants : **128 règles** sourcées (cours Oracle 9i, Merise) avec gain chiffré (CPU, I/O, stockage) pour auditer et optimiser requêtes SQL, PL/SQL, index et schémas. Licence CeCILL v2.1 |
 | [perf-sentinel-claude](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude) | Plugin Claude Code qui écrit des tests d’intégration de performance pour le changement en cours ; Perf Sentinel signale les I/O N+1, redondantes ou lentes avant la production |
 | [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) · [site](https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/) | Génère une déclaration d’accessibilité RGAA conforme au modèle officiel gouv.fr |
 
@@ -136,6 +135,17 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 </details>
 
 <details>
+<summary><strong>🔐 Protéger ses données personnelles</strong> — 1 projet</summary>
+
+*Faites effacer vos données des fichiers des courtiers en données, au nom du RGPD et des lois américaines.*
+
+| Projet | Ce qu’il fait |
+|---|---|
+| [**libroubli**](https://github.com/gridboy/libroubli) | Commun numérique pour demander l’effacement de vos données personnelles. Un registre ouvert recense près de 500 courtiers en données. L’outil en ligne de commande choisit la loi applicable (RGPD, CCPA ou demande volontaire), rédige les lettres et les ouvre dans votre propre messagerie, puis suit les délais légaux et prépare les relances. Rien ne part sans votre confirmation, et l’outil laisse de côté les sites que vous voulez garder (LinkedIn, GitHub, registres d’entreprises). Python, licence EUPL v. 1.2 |
+
+</details>
+
+<details>
 <summary><strong>📚 Savoirs et données</strong> — 5 projets</summary>
 
 *Wiki, boîte à outils et données ouvertes du numérique responsable.*
@@ -154,12 +164,11 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 
 ## 🔗 Partenaires
 
-*EDF et la SNCF publient et maintiennent ces outils open source, qui complètent les nôtres.*
+*EDF publie et maintient cet outil open source, qui complète les nôtres.*
 
 | Projet | Porté par | Ce qu’il fait |
 |---|---|---|
 | [**oPPTimiz**](https://github.com/groupe-edf/oPPTimiz) | EDF | Complément PowerPoint qui allège vos présentations (compression d’images, suppression des masques inutilisés). GPL-3.0 |
-| [**ImpactIA**](https://github.com/SNCFdevelopers/ImpactIA) | SNCF, avec Resilio et Wavestone | Calcule les émissions de GES, l’eau et l’électricité de 30 modèles d’IA générative. À croiser avec [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) |
 
 ---
 
@@ -236,8 +245,9 @@ The **Institut du Numérique Responsable** (INR, Institute for Sustainable IT) i
 
 - **AI coding assistants**: specialized, higher-performance plugins for Claude Code ([green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude)), Codex ([green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex)) and Mistral Vibe ([green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe)), or the generic [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) rules (formerly skill-nr) auto-declined for 11 assistants, plus a Claude Code plugin writing performance integration tests checked by Perf Sentinel ([perf-sentinel-claude](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude)).
 - **Measurement**: carbon-aware performance anti-pattern detection ([perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel)), generative AI footprint ([eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia)), programming language energy benchmarks ([Energy-Languages](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages)).
+- **Privacy**: a digital common that sends GDPR, CCPA and voluntary erasure requests to nearly 500 data brokers from your own mailbox ([libroubli](https://github.com/gridboy/libroubli)).
 - **Audit**: RGESN web audit CLI ([nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli)) and maturity self-assessment ([GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR)).
-- **Partner projects**: [oPPTimiz](https://github.com/groupe-edf/oPPTimiz) by EDF (PowerPoint file size reduction) and [ImpactIA](https://github.com/SNCFdevelopers/ImpactIA) by SNCF (LLM environmental footprint calculator).
+- **Partner projects**: [oPPTimiz](https://github.com/groupe-edf/oPPTimiz) by EDF (PowerPoint file size reduction).
 - **Reference frameworks**: [GR491](https://gr491.isit-europe.org) (responsible digital service design) and [RIA31](https://ref-ia.isit-europe.org) (responsible AI).
 
 <sub>Liste des dépôts vérifiée le 28/10/2026.</sub>
