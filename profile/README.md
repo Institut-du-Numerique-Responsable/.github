@@ -181,6 +181,12 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 | [**EcoTech Knowledge**](https://github.com/les-enovateurs/eco-tech-knowledge) · [site](https://knowledge.les-enovateurs.com/) | Bibliothèque collaborative d’études et de rapports sur le numérique responsable, enrichie par un CMS ouvert aux contributions. Licence AGPL-3.0 |
 | [The Lasting Phone](https://github.com/les-enovateurs/the-lasting-phone) | Animation pour événements : chaque participant scanne un QR code, l’application estime l’âge de son smartphone et un classement en direct désigne le plus ancien. Sensibilise à la durée de vie des terminaux. Licence MIT |
 
+### SNCF
+
+| Projet | Ce qu’il fait |
+|---|---|
+| [**ImpactIA**](https://github.com/SNCFdevelopers/ImpactIA) | Calculateur d’empreinte environnementale de l’IA générative, conçu par la SNCF avec Resilio et Wavestone. Un tableur estime les émissions de GES, l’eau et l’électricité de 50 modèles (Google, Anthropic, OpenAI, Mistral) à partir du nombre de tokens et du mix électrique, et propose des bonnes pratiques d’écoconception de l’IA. Un guide méthodologique détaille les hypothèses. À croiser avec [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) |
+
 ### EDF
 
 | Projet | Ce qu’il fait |
@@ -264,7 +270,7 @@ The **Institut du Numérique Responsable** (INR, Institute for Sustainable IT) i
 - **Measurement**: carbon-aware performance anti-pattern detection ([perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel)), generative AI footprint ([eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia)), programming language energy benchmarks ([Energy-Languages](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages)).
 - **Privacy**: a digital common that sends GDPR, CCPA and voluntary erasure requests to nearly 500 data brokers from your own mailbox ([libroubli](https://github.com/gridboy/libroubli)), alongside our partner Les e-novateurs’ app privacy platform ([Unlock My Data](https://github.com/les-enovateurs/unlock-my-data)), Android app tracker analysis ([app-privacy-timeline](https://github.com/les-enovateurs/app-privacy-timeline)) and inbox cleanup tool ([cleanup-web](https://github.com/les-enovateurs/cleanup-web)).
 - **Audit**: RGESN web audit CLI ([nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli)) and maturity self-assessment ([GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR)).
-- **Partner projects**: [Les e-novateurs](https://github.com/les-enovateurs), a Lyon-based media for sustainable, ethical and accessible tech ([EcoSurf Analyser](https://github.com/les-enovateurs/estimate-good-website) browser extension, [EcoTech Knowledge](https://github.com/les-enovateurs/eco-tech-knowledge) research library, [The Lasting Phone](https://github.com/les-enovateurs/the-lasting-phone) smartphone longevity game), and [oPPTimiz](https://github.com/groupe-edf/oPPTimiz) by EDF (PowerPoint file size reduction).
+- **Partner projects**: [Les e-novateurs](https://github.com/les-enovateurs), a Lyon-based media for sustainable, ethical and accessible tech ([EcoSurf Analyser](https://github.com/les-enovateurs/estimate-good-website) browser extension, [EcoTech Knowledge](https://github.com/les-enovateurs/eco-tech-knowledge) research library, [The Lasting Phone](https://github.com/les-enovateurs/the-lasting-phone) smartphone longevity game), [ImpactIA](https://github.com/SNCFdevelopers/ImpactIA) by SNCF with Resilio and Wavestone (generative AI footprint calculator for 50 models), and [oPPTimiz](https://github.com/groupe-edf/oPPTimiz) by EDF (PowerPoint file size reduction).
 - **Reference frameworks**: [GR491](https://gr491.isit-europe.org) (responsible digital service design) and [RIA31](https://ref-ia.isit-europe.org) (responsible AI).
 
 <sub>Liste des dépôts vérifiée le 28/10/2026.</sub>
