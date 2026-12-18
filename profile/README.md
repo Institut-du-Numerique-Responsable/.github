@@ -49,6 +49,7 @@ Nos trois enjeux :
 | Rédiger un marché public numérique responsable | [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) |
 | Concevoir une architecture sobre | [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) |
 | Faire effacer vos données personnelles chez les courtiers en données | [libroubli](https://github.com/gridboy/libroubli) |
+| Savoir ce qu’une application fait de vos données et exercer vos droits RGPD | [Unlock My Data](https://github.com/les-enovateurs/unlock-my-data) (Les e-novateurs) |
 
 **Filtrer par thème** :
 [`rgesn`](https://github.com/orgs/Institut-du-Numerique-Responsable/repositories?q=topic%3Argesn) ·
@@ -135,13 +136,16 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 </details>
 
 <details>
-<summary><strong>🔐 Protéger ses données personnelles</strong> — 1 projet</summary>
+<summary><strong>🔐 Protéger ses données personnelles</strong> — 4 projets</summary>
 
-*Faites effacer vos données des fichiers des courtiers en données, au nom du RGPD et des lois américaines.*
+*Comprenez ce que les services font de vos données, puis faites-les effacer au nom du RGPD et des lois américaines. libroubli et les outils de nos partenaires [Les e-novateurs](#-partenaires) se complètent.*
 
-| Projet | Ce qu’il fait |
-|---|---|
-| [**libroubli**](https://github.com/gridboy/libroubli) | Commun numérique pour demander l’effacement de vos données personnelles. Un registre ouvert recense près de 500 courtiers en données. L’outil en ligne de commande choisit la loi applicable (RGPD, CCPA ou demande volontaire), rédige les lettres et les ouvre dans votre propre messagerie, puis suit les délais légaux et prépare les relances. Rien ne part sans votre confirmation, et l’outil laisse de côté les sites que vous voulez garder (LinkedIn, GitHub, registres d’entreprises). Python, licence EUPL v. 1.2 |
+| Projet | Porté par | Ce qu’il fait |
+|---|---|---|
+| [**libroubli**](https://github.com/gridboy/libroubli) | INR | Commun numérique pour demander l’effacement de vos données personnelles. Un registre ouvert recense près de 500 courtiers en données. L’outil en ligne de commande choisit la loi applicable (RGPD, CCPA ou demande volontaire), rédige les lettres et les ouvre dans votre propre messagerie, puis suit les délais légaux et prépare les relances. Rien ne part sans votre confirmation, et l’outil laisse de côté les sites que vous voulez garder (LinkedIn, GitHub, registres d’entreprises). Python, licence EUPL v. 1.2 |
+| [**Unlock My Data**](https://github.com/les-enovateurs/unlock-my-data) · [site](https://unlock-my-data.com/) | Les e-novateurs | Plateforme qui compare les pratiques des applications courantes en matière de vie privée, publie des études sur la collecte de données et aide à exercer ses droits RGPD (accès, effacement). Next.js, licence MIT |
+| [app-privacy-timeline](https://github.com/les-enovateurs/app-privacy-timeline) | Les e-novateurs | Analyse statique d’applications Android version après version : permissions, SDK traceurs, poids, points de terminaison réseau. Chaque mesure est datée et liée à l’empreinte `sha256` du binaire, et l’outil vérifie ses résultats face aux rapports Exodus Privacy. Il alimente les chiffres d’Unlock My Data. Python, licence MIT |
+| [cleanup-web](https://github.com/les-enovateurs/cleanup-web) | Les e-novateurs | Analyse un export de messagerie, repère les expéditeurs commerciaux et prépare les demandes de suppression RGPD et les instructions de désabonnement (CLI ou interface graphique, FR/EN). Python, licence GPL-3.0 |
 
 </details>
 
@@ -164,11 +168,24 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 
 ## 🔗 Partenaires
 
-*EDF publie et maintient cet outil open source, qui complète les nôtres.*
+*Nos partenaires publient et maintiennent ces outils open source, qui complètent les nôtres.*
 
-| Projet | Porté par | Ce qu’il fait |
-|---|---|---|
-| [**oPPTimiz**](https://github.com/groupe-edf/oPPTimiz) | EDF | Complément PowerPoint qui allège vos présentations (compression d’images, suppression des masques inutilisés). GPL-3.0 |
+### Les e-novateurs
+
+[**Les e-novateurs**](https://github.com/les-enovateurs) · [site](https://les-enovateurs.com/) est un média lyonnais consacré à un numérique durable, éthique et accessible. Il développe des outils libres pour comprendre les impacts du numérique et reprendre la main sur ses données. Leurs outils de protection des données figurent dans la rubrique [🔐 Protéger ses données personnelles](#-projets-par-catégorie).
+
+| Projet | Ce qu’il fait |
+|---|---|
+| [**Unlock My Data**](https://github.com/les-enovateurs/unlock-my-data) · [site](https://unlock-my-data.com/) | Pratiques des applications en matière de vie privée et exercice des droits RGPD |
+| [**EcoSurf Analyser**](https://github.com/les-enovateurs/estimate-good-website) · [Firefox](https://addons.mozilla.org/firefox/addon/ecosurf-analyser/) · [Chrome](https://chromewebstore.google.com/detail/ecosurf-analyser/ikhjihalbdlnjacdnonecbddejboajkl) | Extension de navigateur qui affiche la note EcoIndex (A à G) de la page visitée et demande une analyse si le site n’en a pas encore. Licence MIT |
+| [**EcoTech Knowledge**](https://github.com/les-enovateurs/eco-tech-knowledge) · [site](https://knowledge.les-enovateurs.com/) | Bibliothèque collaborative d’études et de rapports sur le numérique responsable, enrichie par un CMS ouvert aux contributions. Licence AGPL-3.0 |
+| [The Lasting Phone](https://github.com/les-enovateurs/the-lasting-phone) | Animation pour événements : chaque participant scanne un QR code, l’application estime l’âge de son smartphone et un classement en direct désigne le plus ancien. Sensibilise à la durée de vie des terminaux. Licence MIT |
+
+### EDF
+
+| Projet | Ce qu’il fait |
+|---|---|
+| [**oPPTimiz**](https://github.com/groupe-edf/oPPTimiz) | Complément PowerPoint qui allège vos présentations (compression d’images, suppression des masques inutilisés). GPL-3.0 |
 
 ---
 
@@ -245,9 +262,9 @@ The **Institut du Numérique Responsable** (INR, Institute for Sustainable IT) i
 
 - **AI coding assistants**: specialized, higher-performance plugins for Claude Code ([green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude)), Codex ([green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex)) and Mistral Vibe ([green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe)), or the generic [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) rules (formerly skill-nr) auto-declined for 11 assistants, plus a Claude Code plugin writing performance integration tests checked by Perf Sentinel ([perf-sentinel-claude](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude)).
 - **Measurement**: carbon-aware performance anti-pattern detection ([perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel)), generative AI footprint ([eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia)), programming language energy benchmarks ([Energy-Languages](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages)).
-- **Privacy**: a digital common that sends GDPR, CCPA and voluntary erasure requests to nearly 500 data brokers from your own mailbox ([libroubli](https://github.com/gridboy/libroubli)).
+- **Privacy**: a digital common that sends GDPR, CCPA and voluntary erasure requests to nearly 500 data brokers from your own mailbox ([libroubli](https://github.com/gridboy/libroubli)), alongside our partner Les e-novateurs’ app privacy platform ([Unlock My Data](https://github.com/les-enovateurs/unlock-my-data)), Android app tracker analysis ([app-privacy-timeline](https://github.com/les-enovateurs/app-privacy-timeline)) and inbox cleanup tool ([cleanup-web](https://github.com/les-enovateurs/cleanup-web)).
 - **Audit**: RGESN web audit CLI ([nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli)) and maturity self-assessment ([GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR)).
-- **Partner projects**: [oPPTimiz](https://github.com/groupe-edf/oPPTimiz) by EDF (PowerPoint file size reduction).
+- **Partner projects**: [Les e-novateurs](https://github.com/les-enovateurs), a Lyon-based media for sustainable, ethical and accessible tech ([EcoSurf Analyser](https://github.com/les-enovateurs/estimate-good-website) browser extension, [EcoTech Knowledge](https://github.com/les-enovateurs/eco-tech-knowledge) research library, [The Lasting Phone](https://github.com/les-enovateurs/the-lasting-phone) smartphone longevity game), and [oPPTimiz](https://github.com/groupe-edf/oPPTimiz) by EDF (PowerPoint file size reduction).
 - **Reference frameworks**: [GR491](https://gr491.isit-europe.org) (responsible digital service design) and [RIA31](https://ref-ia.isit-europe.org) (responsible AI).
 
 <sub>Liste des dépôts vérifiée le 28/10/2026.</sub>
