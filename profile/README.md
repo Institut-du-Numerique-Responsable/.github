@@ -37,7 +37,7 @@ Nos trois enjeux :
 
 | Vous voulez… | Commencez par |
 |---|---|
-| Que votre assistant IA écrive du code sobre et accessible | Selon votre outil : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) (Claude Code) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) (Codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe) — ou [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) pour 11 assistants · [green-sql](https://github.com/gridboy/green-sql) (SQL / SGBD) |
+| Que votre assistant IA écrive du code sobre et accessible | Selon votre outil : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) (Claude Code) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) (Codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe), ou [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) pour 11 assistants · [green-sql](https://github.com/gridboy/green-sql) (SQL / SGBD) |
 | Auditer un site web (RGESN, accessibilité) | [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) |
 | Rédiger une déclaration d’accessibilité RGAA | [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | Détecter le gaspillage d’une application en production | [perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel) |
@@ -67,7 +67,7 @@ Nos trois enjeux :
 ## 📦 Projets par catégorie
 
 <details open>
-<summary><strong>🤖 IA de code responsable</strong> — 8 projets</summary>
+<summary><strong>🤖 IA de code responsable</strong> (8 projets)</summary>
 
 Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons de l’installer :
 
@@ -93,7 +93,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 </details>
 
 <details>
-<summary><strong>📏 Mesurer l’impact</strong> — 7 projets</summary>
+<summary><strong>📏 Mesurer l’impact</strong> (7 projets)</summary>
 
 *Chiffrez l’énergie, le carbone et l’eau de vos services.*
 
@@ -110,7 +110,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 </details>
 
 <details>
-<summary><strong>🔍 Auditer et piloter</strong> — 3 projets</summary>
+<summary><strong>🔍 Auditer et piloter</strong> (3 projets)</summary>
 
 *Évaluez la conformité et la maturité de votre organisation, puis fixez vos priorités.*
 
@@ -123,7 +123,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 </details>
 
 <details>
-<summary><strong>🏗️ Concevoir et acheter</strong> — 3 projets</summary>
+<summary><strong>🏗️ Concevoir et acheter</strong> (3 projets)</summary>
 
 *Bonnes pratiques d’architecture et clauses pour les achats publics.*
 
@@ -136,7 +136,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 </details>
 
 <details>
-<summary><strong>🔐 Protéger ses données personnelles</strong> — 4 projets</summary>
+<summary><strong>🔐 Protéger ses données personnelles</strong> (4 projets)</summary>
 
 *Comprenez ce que les services font de vos données, puis faites-les effacer au nom du RGPD et des lois américaines. libroubli et les outils de nos partenaires [Les e-novateurs](#-partenaires) se complètent.*
 
@@ -150,7 +150,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 </details>
 
 <details>
-<summary><strong>📚 Savoirs et données</strong> — 5 projets</summary>
+<summary><strong>📚 Savoirs et données</strong> (5 projets)</summary>
 
 *Wiki, boîte à outils et données ouvertes du numérique responsable.*
 
@@ -205,12 +205,12 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 
 | Ressource | Accès |
 |---|---|
-| **GR491** — conception responsable des services numériques | [gr491.isit-europe.org](https://gr491.isit-europe.org) |
-| **RIA31** — référentiel pour une IA responsable | [ref-ia.isit-europe.org](https://ref-ia.isit-europe.org) |
-| **WeNR 2.0** — empreinte du numérique des organisations | [wenr.isit-europe.org](https://wenr.isit-europe.org) |
+| **GR491** : conception responsable des services numériques | [gr491.isit-europe.org](https://gr491.isit-europe.org) |
+| **RIA31** : référentiel pour une IA responsable | [ref-ia.isit-europe.org](https://ref-ia.isit-europe.org) |
+| **WeNR 2.0** : empreinte du numérique des organisations | [wenr.isit-europe.org](https://wenr.isit-europe.org) |
 | **Chartes Numérique Responsable & IA Responsable** | [charter.isit-europe.org](https://charter.isit-europe.org/?lang=fr_FR) |
-| **Académie NR** — MOOC et formations | [academie-nr.org](https://www.academie-nr.org) |
-| **Wiki-NR** — encyclopédie du numérique responsable | [fr.wiki.isit-europe.org](https://fr.wiki.isit-europe.org/nr/Accueil) |
+| **Académie NR** : MOOC et formations | [academie-nr.org](https://www.academie-nr.org) |
+| **Wiki-NR** : encyclopédie du numérique responsable | [fr.wiki.isit-europe.org](https://fr.wiki.isit-europe.org/nr/Accueil) |
 | **Digital Cleanup Day** | [digital-cleanup-day.fr](https://digital-cleanup-day.fr) |
 
 ---
