@@ -37,7 +37,7 @@ Nos trois enjeux :
 
 | Vous voulez… | Commencez par |
 |---|---|
-| Que votre assistant IA écrive du code sobre et accessible | Selon votre outil : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) (Claude Code) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) (Codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe), ou [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) pour 11 assistants · [green-sql](https://github.com/gridboy/green-sql) (SQL / SGBD) |
+| Que votre assistant IA écrive du code sobre et accessible | Selon votre outil : [green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude) (Claude Code) · [green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex) (Codex) · [green-vibe](https://github.com/Institut-du-Numerique-Responsable/green-vibe) (Mistral Vibe), ou [green-skill](https://github.com/Institut-du-Numerique-Responsable/green-skill) pour 11 assistants · [green-sql](https://github.com/Institut-du-Numerique-Responsable/green-sql) (SQL / SGBD) |
 | Auditer un site web (RGESN, accessibilité) | [nr-analysis-cli](https://github.com/Institut-du-Numerique-Responsable/nr-analysis-cli) |
 | Rédiger une déclaration d’accessibilité RGAA | [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | Détecter le gaspillage d’une application en production | [perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel) |
@@ -47,7 +47,7 @@ Nos trois enjeux :
 | Calculer votre empreinte numérique personnelle | [myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact) |
 | Évaluer et prioriser la démarche NR d’une organisation | [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) · [guide-maturite-parties-prenantes](https://github.com/Institut-du-Numerique-Responsable/guide-maturite-parties-prenantes) |
 | Rédiger un marché public numérique responsable | [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) |
-| Concevoir une architecture sobre | [BP-AIR](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) |
+| Concevoir une architecture sobre | [architecture-informatique-responsable](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable) · [guide et fiches](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/) |
 | Faire effacer vos données personnelles chez les courtiers en données | [libroubli](https://github.com/gridboy/libroubli) |
 | Savoir ce qu’une application fait de vos données et exercer vos droits RGPD | [Unlock My Data](https://github.com/les-enovateurs/unlock-my-data) (Les e-novateurs) |
 
@@ -86,7 +86,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 
 | Projet | Ce qu’il fait |
 |---|---|
-| [green-sql](https://github.com/gridboy/green-sql) | Skill d’écoconception pour la couche données, pour tous les assistants : **128 règles** sourcées (cours Oracle 9i, Merise) avec gain chiffré (CPU, I/O, stockage) pour auditer et optimiser requêtes SQL, PL/SQL, index et schémas. Licence CeCILL v2.1 |
+| [green-sql](https://github.com/Institut-du-Numerique-Responsable/green-sql) | Skill d’écoconception pour la couche données, pour tous les assistants : **128 règles** sourcées (cours Oracle 9i, Merise) avec gain chiffré (CPU, I/O, stockage) pour auditer et optimiser requêtes SQL, PL/SQL, index et schémas. Licence CeCILL v2.1 |
 | [perf-sentinel-claude](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-claude) | Plugin Claude Code qui écrit des tests d’intégration de performance pour le changement en cours ; Perf Sentinel signale les I/O N+1, redondantes ou lentes avant la production |
 | [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) · [site](https://institut-du-numerique-responsable.github.io/claude_skill_accessibilite/) | Génère une déclaration d’accessibilité RGAA conforme au modèle officiel gouv.fr |
 
@@ -129,7 +129,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 
 | Projet | Ce qu’il fait |
 |---|---|
-| [**BP-AIR**](https://github.com/Institut-du-Numerique-Responsable/BP-AIR) | Fiches de bonnes pratiques pour des architectures informatiques responsables |
+| [**architecture-informatique-responsable**](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable) *(anciennement BP-AIR)* · [site](https://institut-du-numerique-responsable.github.io/architecture-informatique-responsable/) | Guide et 20 fiches de bonnes pratiques du groupe de travail AIR pour des architectures informatiques responsables |
 | [**clausier_nr_v2**](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) · [site](https://institutnr.org/clausier-numerique-ecoresponsable) | Sources du clausier numérique responsable v2, pour intégrer l’écoconception dans la commande publique |
 | [bw_camera](https://github.com/Institut-du-Numerique-Responsable/bw_camera) · [site](https://institut-du-numerique-responsable.github.io/bw_camera/) | Caméra virtuelle noir et blanc pour Linux (V4L2) : réduit la bande passante et l’énergie de la visioconférence. Compatible Teams, Chrome, Zoom, OBS |
 
@@ -150,7 +150,7 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 </details>
 
 <details>
-<summary><strong>📚 Savoirs et données</strong> (5 projets)</summary>
+<summary><strong>📚 Savoirs et données</strong> (4 projets)</summary>
 
 *Wiki, boîte à outils et données ouvertes du numérique responsable.*
 
@@ -158,7 +158,6 @@ Un même socle de règles (**RGESN · GR491 · Opquast · RGAA**), deux façons 
 |---|---|
 | [**wiki-nr**](https://github.com/Institut-du-Numerique-Responsable/wiki-nr) · [site](https://fr.wiki.isit-europe.org/nr/Accueil) | Sources publiques du Wiki du numérique responsable en cinq langues (FR, EN, ES, DE, NL), avec outils d’export et de vérification |
 | [boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils) · [site](https://institutnr.org/boite-a-outils-reen) | Site de la boîte à outils de l’INR |
-| [dataviz-digital-cleanup](https://github.com/Institut-du-Numerique-Responsable/dataviz-digital-cleanup) | Collecte et visualisation des données des Digital Cleanup Day |
 | [isit-europe](https://github.com/Institut-du-Numerique-Responsable/isit-europe) · [site](https://isit-europe.org/) | Page d’accueil de l’Institut à l’échelle européenne (ISIT) |
 | [charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr) · [site](https://institut-du-numerique-responsable.github.io/charte_benr/) | Charte de la ou du bénévole à l’INR : engagements, rôles et cadre du bénévolat |
 
@@ -279,4 +278,4 @@ The **Institut du Numérique Responsable** (INR, Institute for Sustainable IT) i
 - **Partner projects**: [Les e-novateurs](https://github.com/les-enovateurs), a Lyon-based media for sustainable, ethical and accessible tech ([EcoSurf Analyser](https://github.com/les-enovateurs/estimate-good-website) browser extension, [EcoTech Knowledge](https://github.com/les-enovateurs/eco-tech-knowledge) research library, [The Lasting Phone](https://github.com/les-enovateurs/the-lasting-phone) smartphone longevity game), [ImpactIA](https://github.com/SNCFdevelopers/ImpactIA) by SNCF with Resilio and Wavestone (generative AI footprint calculator for 50 models), [EcoLogits](https://github.com/mlco2/ecologits) by the CodeCarbon non-profit (energy and environmental impacts of generative AI API calls), and [oPPTimiz](https://github.com/groupe-edf/oPPTimiz) by EDF (PowerPoint file size reduction).
 - **Reference frameworks**: [GR491](https://gr491.isit-europe.org) (responsible digital service design) and [RIA31](https://ref-ia.isit-europe.org) (responsible AI).
 
-<sub>Liste des dépôts vérifiée le 28/10/2026.</sub>
+<sub>Liste des dépôts vérifiée le 19/12/2026.</sub>
