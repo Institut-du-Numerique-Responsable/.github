@@ -18,7 +18,7 @@
 
 L'**Institut du Numérique Responsable (INR, Istituto per il digitale responsabile)** è un'associazione francese senza scopo di lucro (loi 1901) fondata nel 2018. Con ISIT Belgique e ISIT Suisse forma la rete europea degli Institutes for Sustainable IT (**ISIT**).
 
-Qui pubblichiamo **25 repository open source**. I vostri team vi trovano il necessario per scrivere codice sobrio, misurare l'energia e il carbonio di un software, verificare un sito, progettare un'architettura responsabile e redigere un appalto pubblico.
+Qui pubblichiamo **26 repository open source**. I vostri team vi trovano il necessario per scrivere codice sobrio, misurare l'energia e il carbonio di un software, verificare un sito, progettare un'architettura responsabile e redigere un appalto pubblico.
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
@@ -80,6 +80,10 @@ Adattiamo una stessa base di regole (RGESN, GR491, Opquast, RGAA) a ogni assiste
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([sito](https://en.wiki.isit-europe.org/nr/Sustainable_IT)) (in inglese): sorgenti del Wiki del digitale responsabile, in cinque lingue.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([sito](https://sustainableit-tools.isit-europe.org/)): catalogo di strumenti del digitale responsabile.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([sito](https://institut-du-numerique-responsable.github.io/charte_benr/)): carta dei volontari dell'INR.
+
+### Fare pulizia digitale
+
+- **[boitenette](https://github.com/Institut-du-Numerique-Responsable/boitenette)**: Boîte Nette individua le email inutili della vostra casella di posta, le sposta nel cestino e mostra lo spazio liberato. Progetto in fase di progettazione per il Digital Cleanup Day, ancora senza codice.
 
 ### Proteggere i propri dati personali
 
@@ -156,7 +160,7 @@ Il **RGESN** (Référentiel général d'écoconception de services numériques) 
 
 <br>
 
-Sì. Potete usare, modificare e ridistribuire ciascuno dei 25 repository pubblici secondo la licenza indicata nel repository.
+Sì. Potete usare, modificare e ridistribuire ciascuno dei 26 repository pubblici secondo la licenza indicata nel repository.
 </details>
 
-<sub>Elenco dei repository verificato il 19/12/2026.</sub>
+<sub>Elenco dei repository verificato il 20/12/2026.</sub>

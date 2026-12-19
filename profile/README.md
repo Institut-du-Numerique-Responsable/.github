@@ -18,7 +18,7 @@
 
 L'**Institut du Numérique Responsable (INR)** est une association française loi 1901 créée en 2018. Avec ISIT Belgique et ISIT Suisse, il forme le réseau européen des Institutes for Sustainable IT (**ISIT**).
 
-Nous publions ici **25 dépôts open source**. Vos équipes y trouvent de quoi écrire du code sobre, mesurer l'énergie et le carbone d'un logiciel, auditer un site, concevoir une architecture responsable et rédiger un marché public.
+Nous publions ici **26 dépôts open source**. Vos équipes y trouvent de quoi écrire du code sobre, mesurer l'énergie et le carbone d'un logiciel, auditer un site, concevoir une architecture responsable et rédiger un marché public.
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
@@ -80,6 +80,10 @@ Nous adaptons un même socle de règles (RGESN, GR491, Opquast, RGAA) à chaque 
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([site](https://fr.wiki.isit-europe.org/nr/Accueil)) : sources du Wiki du numérique responsable, en cinq langues.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([site](https://sustainableit-tools.isit-europe.org/)) : catalogue d'outils du numérique responsable.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([site](https://institut-du-numerique-responsable.github.io/charte_benr/)) : charte des bénévoles de l'INR.
+
+### Faire le ménage numérique
+
+- **[boitenette](https://github.com/Institut-du-Numerique-Responsable/boitenette)** : Boîte Nette repère les emails inutiles de votre messagerie, les déplace vers la corbeille et affiche le poids libéré. Projet en conception pour le Digital Cleanup Day, sans code pour l'instant.
 
 ### Protéger ses données personnelles
 
@@ -156,7 +160,7 @@ Le **RGESN** (Référentiel général d'écoconception de services numériques) 
 
 <br>
 
-Oui. Vous pouvez utiliser, modifier et redistribuer chacun des 25 dépôts publics selon la licence indiquée dans le dépôt.
+Oui. Vous pouvez utiliser, modifier et redistribuer chacun des 26 dépôts publics selon la licence indiquée dans le dépôt.
 </details>
 
-<sub>Liste des dépôts vérifiée le 19/12/2026.</sub>
+<sub>Liste des dépôts vérifiée le 20/12/2026.</sub>

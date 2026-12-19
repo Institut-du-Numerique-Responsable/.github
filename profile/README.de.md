@@ -18,7 +18,7 @@
 
 Das **Institut du Numérique Responsable (INR, Institut für nachhaltige IT)** ist ein gemeinnütziger Verein nach französischem Recht (loi 1901), gegründet 2018. Mit ISIT Belgien und ISIT Schweiz bildet es das europäische Netzwerk der Institutes for Sustainable IT (**ISIT**).
 
-Wir veröffentlichen hier **25 Open-Source-Repositories**. Ihre Teams finden darin Werkzeuge, um ressourcenschonenden Code zu schreiben, Energie und CO₂ einer Software zu messen, eine Website zu prüfen, eine verantwortungsvolle Architektur zu entwerfen und einen öffentlichen Auftrag zu formulieren.
+Wir veröffentlichen hier **26 Open-Source-Repositories**. Ihre Teams finden darin Werkzeuge, um ressourcenschonenden Code zu schreiben, Energie und CO₂ einer Software zu messen, eine Website zu prüfen, eine verantwortungsvolle Architektur zu entwerfen und einen öffentlichen Auftrag zu formulieren.
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
@@ -80,6 +80,10 @@ Wir passen einen gemeinsamen Satz von Regeln (RGESN, GR491, Opquast, RGAA) an je
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([Website](https://de.wiki.isit-europe.org/nr/Green_IT)): Quellen des Wikis zur verantwortungsvollen Digitalisierung, in fünf Sprachen.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([Website](https://sustainableit-tools.isit-europe.org/)): Katalog von Werkzeugen für verantwortungsvolle Digitalisierung.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([Website](https://institut-du-numerique-responsable.github.io/charte_benr/)): Charta der Ehrenamtlichen des INR.
+
+### Digital aufräumen
+
+- **[boitenette](https://github.com/Institut-du-Numerique-Responsable/boitenette)**: Boîte Nette findet überflüssige E-Mails in Ihrem Postfach, verschiebt sie in den Papierkorb und zeigt den frei gewordenen Speicherplatz an. Projekt in der Konzeptionsphase für den Digital Cleanup Day, noch ohne Code.
 
 ### Persönliche Daten schützen
 
@@ -156,7 +160,7 @@ Das **RGESN** (Référentiel général d'écoconception de services numériques)
 
 <br>
 
-Ja. Sie dürfen jedes der 25 öffentlichen Repositories nutzen, ändern und weitergeben, gemäß der Lizenz, die im Repository angegeben ist.
+Ja. Sie dürfen jedes der 26 öffentlichen Repositories nutzen, ändern und weitergeben, gemäß der Lizenz, die im Repository angegeben ist.
 </details>
 
-<sub>Liste der Repositories geprüft am 19.12.2026.</sub>
+<sub>Liste der Repositories geprüft am 20.12.2026.</sub>
