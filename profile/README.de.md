@@ -79,7 +79,6 @@ Wir passen einen gemeinsamen Satz von Regeln (RGESN, GR491, Opquast, RGAA) an je
 
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([Website](https://de.wiki.isit-europe.org/nr/Green_IT)): Quellen des Wikis zur verantwortungsvollen Digitalisierung, in fünf Sprachen.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([Website](https://sustainableit-tools.isit-europe.org/)): Katalog von Werkzeugen für verantwortungsvolle Digitalisierung.
-- **[isit-europe](https://github.com/Institut-du-Numerique-Responsable/isit-europe)** ([Website](https://isit-europe.org/)): Website des europäischen Netzwerks ISIT.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([Website](https://institut-du-numerique-responsable.github.io/charte_benr/)): Charta der Ehrenamtlichen des INR.
 
 ### Persönliche Daten schützen

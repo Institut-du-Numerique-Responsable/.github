@@ -79,7 +79,6 @@ Wij passen één gemeenschappelijke set regels (RGESN, GR491, Opquast, RGAA) aan
 
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([site](https://nl.wiki.isit-europe.org/nr/Duurzame_IT)): bronnen van de Wiki over duurzame IT, in vijf talen.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([site](https://sustainableit-tools.isit-europe.org/)): catalogus van tools voor duurzame IT.
-- **[isit-europe](https://github.com/Institut-du-Numerique-Responsable/isit-europe)** ([site](https://isit-europe.org/)): website van het Europese ISIT-netwerk.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([site](https://institut-du-numerique-responsable.github.io/charte_benr/)): handvest van de vrijwilligers van het INR.
 
 ### Persoonsgegevens beschermen

@@ -79,7 +79,6 @@ Nous adaptons un même socle de règles (RGESN, GR491, Opquast, RGAA) à chaque 
 
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([site](https://fr.wiki.isit-europe.org/nr/Accueil)) : sources du Wiki du numérique responsable, en cinq langues.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([site](https://sustainableit-tools.isit-europe.org/)) : catalogue d'outils du numérique responsable.
-- **[isit-europe](https://github.com/Institut-du-Numerique-Responsable/isit-europe)** ([site](https://isit-europe.org/)) : site du réseau européen ISIT.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([site](https://institut-du-numerique-responsable.github.io/charte_benr/)) : charte des bénévoles de l'INR.
 
 ### Protéger ses données personnelles
