@@ -79,7 +79,6 @@ We adapt one shared set of rules (RGESN, GR491, Opquast, RGAA) to each assistant
 
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([site](https://en.wiki.isit-europe.org/nr/Sustainable_IT)): sources of the Sustainable IT Wiki, in five languages.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([site](https://sustainableit-tools.isit-europe.org/)): catalogue of sustainable IT tools.
-- **[isit-europe](https://github.com/Institut-du-Numerique-Responsable/isit-europe)** ([site](https://isit-europe.org/)): website of the European ISIT network.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([site](https://institut-du-numerique-responsable.github.io/charte_benr/)): charter for INR volunteers.
 
 ### Protect your personal data

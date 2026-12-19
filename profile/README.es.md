@@ -79,7 +79,6 @@ Adaptamos una misma base de reglas (RGESN, GR491, Opquast, RGAA) a cada asistent
 
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([sitio](https://es.wiki.isit-europe.org/nr/TI_Responsable)): fuentes del Wiki de la TI responsable, en cinco idiomas.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([sitio](https://sustainableit-tools.isit-europe.org/)): catálogo de herramientas de TI responsable.
-- **[isit-europe](https://github.com/Institut-du-Numerique-Responsable/isit-europe)** ([sitio](https://isit-europe.org/)): sitio de la red europea ISIT.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([sitio](https://institut-du-numerique-responsable.github.io/charte_benr/)): carta de los voluntarios del INR.
 
 ### Proteger sus datos personales
