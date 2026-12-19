@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Vrije tools voor zuinige, toegankelijke en nuttige IT</h1>
+<h1 align="center">Vrije tools voor zuinige, toegankelijke en ethische IT</h1>
 
 <p align="center">
   <a href="https://github.com/Institut-du-Numerique-Responsable">Français</a> ·

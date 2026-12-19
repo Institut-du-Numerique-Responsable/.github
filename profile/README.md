@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Des outils libres pour un numérique sobre, accessible et utile</h1>
+<h1 align="center">Des outils libres pour un numérique sobre, accessible et éthique</h1>
 
 <p align="center">
   <strong>Français</strong> ·

@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Strumenti liberi per un digitale sobrio, accessibile e utile</h1>
+<h1 align="center">Strumenti liberi per un digitale sobrio, accessibile ed etico</h1>
 
 <p align="center">
   <a href="https://github.com/Institut-du-Numerique-Responsable">Français</a> ·
