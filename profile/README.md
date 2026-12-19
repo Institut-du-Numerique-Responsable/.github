@@ -22,7 +22,7 @@ Nous publions ici **25 dépôts open source**. Vos équipes y trouvent de quoi �
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
-## Par où commencer
+## Commencer par votre besoin
 
 | Vous voulez | Ouvrez |
 |---|---|
@@ -43,7 +43,7 @@ Nous publions ici **25 dépôts open source**. Vos équipes y trouvent de quoi �
 
 ### Écrire du code responsable avec une IA
 
-Un même socle de règles (RGESN, GR491, Opquast, RGAA), décliné pour chaque assistant.
+Nous adaptons un même socle de règles (RGESN, GR491, Opquast, RGAA) à chaque assistant.
 
 - **[green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude)** ([site](https://institut-du-numerique-responsable.github.io/green-claude/)) : skill, audit local et hooks pour Claude Code.
 - **[green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex)** ([site](https://institut-du-numerique-responsable.github.io/green-codex/)) : conception, développement et revue dans Codex, avec un bilan numérique responsable.
@@ -119,13 +119,13 @@ Nos partenaires publient des outils qui complètent celui-ci : voir [Outils de n
 
 </details>
 
-## Qui porte ces projets
+## L'équipe
 
 - **Vincent Courboulay**, directeur scientifique de l'INR, enseignant-chercheur à La Rochelle Université.
 - **Guillaume Gallon** ([@gridboy](https://github.com/gridboy)), architecte et développeur, mainteneur principal des dépôts.
 - **Robin Trassard** ([@robintra](https://github.com/robintra)), Tech Lead Green IT, créateur de Perf Sentinel.
 
-Merci aux contributrices et contributeurs, en particulier [@jpreisner](https://github.com/jpreisner), [@jules-delecour-dav](https://github.com/jules-delecour-dav), [@overgeynst](https://github.com/overgeynst), [@GChapel](https://github.com/GChapel), [@GaelGirodon](https://github.com/GaelGirodon), [@benoittisserand](https://github.com/benoittisserand), [@onyrakotoarivelo](https://github.com/onyrakotoarivelo), [@Damien-Ar](https://github.com/Damien-Ar) et [@jenovateurs](https://github.com/jenovateurs). Chaque dépôt nomme ses contributeurs dans son fichier `CITATION.cff`.
+Merci aux contributrices et contributeurs, en particulier [@jpreisner](https://github.com/jpreisner), [@jules-delecour-dav](https://github.com/jules-delecour-dav), [@overgeynst](https://github.com/overgeynst), [@GChapel](https://github.com/GChapel), [@GaelGirodon](https://github.com/GaelGirodon), [@benoittisserand](https://github.com/benoittisserand), [@onyrakotoarivelo](https://github.com/onyrakotoarivelo), [@Damien-Ar](https://github.com/Damien-Ar) et [@jenovateurs](https://github.com/jenovateurs). Vous trouvez les contributeurs de chaque dépôt dans son fichier `CITATION.cff`.
 
 ## Participer
 
