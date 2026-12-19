@@ -22,7 +22,7 @@ Wir veröffentlichen hier **25 Open-Source-Repositories**. Ihre Teams finden dar
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
-## Wo Sie anfangen
+## Einstieg nach Bedarf
 
 | Sie möchten | Öffnen Sie |
 |---|---|
@@ -43,7 +43,7 @@ Wir veröffentlichen hier **25 Open-Source-Repositories**. Ihre Teams finden dar
 
 ### Verantwortungsvollen Code mit einer KI schreiben
 
-Ein gemeinsamer Satz von Regeln (RGESN, GR491, Opquast, RGAA), angepasst an jeden Assistenten.
+Wir passen einen gemeinsamen Satz von Regeln (RGESN, GR491, Opquast, RGAA) an jeden Assistenten an.
 
 - **[green-claude](https://github.com/Institut-du-Numerique-Responsable/green-claude)** ([Website](https://institut-du-numerique-responsable.github.io/green-claude/)): Skill, lokales Audit und Hooks für Claude Code.
 - **[green-codex](https://github.com/Institut-du-Numerique-Responsable/green-codex)** ([Website](https://institut-du-numerique-responsable.github.io/green-codex/)): Entwurf, Entwicklung und Review in Codex, mit einer Bilanz zur verantwortungsvollen Digitalisierung.
@@ -119,13 +119,13 @@ Unsere Partner veröffentlichen Werkzeuge, die dieses ergänzen: siehe [Werkzeug
 
 </details>
 
-## Wer diese Projekte trägt
+## Das Team
 
 - **Vincent Courboulay**, wissenschaftlicher Direktor des INR, Hochschullehrer und Forscher an der La Rochelle Université.
 - **Guillaume Gallon** ([@gridboy](https://github.com/gridboy)), Architekt und Entwickler, Hauptmaintainer der Repositories.
 - **Robin Trassard** ([@robintra](https://github.com/robintra)), Tech Lead Green IT, Urheber von Perf Sentinel.
 
-Danke an alle Mitwirkenden, insbesondere [@jpreisner](https://github.com/jpreisner), [@jules-delecour-dav](https://github.com/jules-delecour-dav), [@overgeynst](https://github.com/overgeynst), [@GChapel](https://github.com/GChapel), [@GaelGirodon](https://github.com/GaelGirodon), [@benoittisserand](https://github.com/benoittisserand), [@onyrakotoarivelo](https://github.com/onyrakotoarivelo), [@Damien-Ar](https://github.com/Damien-Ar) und [@jenovateurs](https://github.com/jenovateurs). Jedes Repository nennt seine Mitwirkenden in der Datei `CITATION.cff`.
+Danke an alle Mitwirkenden, insbesondere [@jpreisner](https://github.com/jpreisner), [@jules-delecour-dav](https://github.com/jules-delecour-dav), [@overgeynst](https://github.com/overgeynst), [@GChapel](https://github.com/GChapel), [@GaelGirodon](https://github.com/GaelGirodon), [@benoittisserand](https://github.com/benoittisserand), [@onyrakotoarivelo](https://github.com/onyrakotoarivelo), [@Damien-Ar](https://github.com/Damien-Ar) und [@jenovateurs](https://github.com/jenovateurs). Die Mitwirkenden jedes Repositorys finden Sie in dessen Datei `CITATION.cff`.
 
 ## Mitmachen
 
