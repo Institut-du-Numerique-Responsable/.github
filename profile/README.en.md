@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Open source tools for frugal, accessible and useful IT</h1>
+<h1 align="center">Open source tools for frugal, accessible and ethical IT</h1>
 
 <p align="center">
   <a href="https://github.com/Institut-du-Numerique-Responsable">Français</a> ·

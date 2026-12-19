@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Freie Werkzeuge für eine sparsame, barrierefreie und nützliche Digitalisierung</h1>
+<h1 align="center">Freie Werkzeuge für eine sparsame, barrierefreie und ethische Digitalisierung</h1>
 
 <p align="center">
   <a href="https://github.com/Institut-du-Numerique-Responsable">Français</a> ·

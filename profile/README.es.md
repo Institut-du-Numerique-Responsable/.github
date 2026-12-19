@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<h1 align="center">Herramientas libres para una TI sobria, accesible y útil</h1>
+<h1 align="center">Herramientas libres para una TI sobria, accesible y ética</h1>
 
 <p align="center">
   <a href="https://github.com/Institut-du-Numerique-Responsable">Français</a> ·
