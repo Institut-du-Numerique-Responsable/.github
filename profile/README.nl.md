@@ -18,7 +18,7 @@
 
 Het **Institut du Numérique Responsable (INR, Instituut voor Duurzame IT)** is een Franse vereniging zonder winstoogmerk (loi 1901), opgericht in 2018. Samen met ISIT België en ISIT Zwitserland vormt het het Europese netwerk van de Institutes for Sustainable IT (**ISIT**).
 
-Wij publiceren hier **25 open source-repository's**. Uw teams vinden er wat ze nodig hebben om zuinige code te schrijven, de energie en de CO₂ van software te meten, een website te auditen, een duurzame architectuur te ontwerpen en een overheidsopdracht op te stellen.
+Wij publiceren hier **26 open source-repository's**. Uw teams vinden er wat ze nodig hebben om zuinige code te schrijven, de energie en de CO₂ van software te meten, een website te auditen, een duurzame architectuur te ontwerpen en een overheidsopdracht op te stellen.
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
@@ -80,6 +80,10 @@ Wij passen één gemeenschappelijke set regels (RGESN, GR491, Opquast, RGAA) aan
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([site](https://nl.wiki.isit-europe.org/nr/Duurzame_IT)): bronnen van de Wiki over duurzame IT, in vijf talen.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([site](https://sustainableit-tools.isit-europe.org/)): catalogus van tools voor duurzame IT.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([site](https://institut-du-numerique-responsable.github.io/charte_benr/)): handvest van de vrijwilligers van het INR.
+
+### Digitaal opruimen
+
+- **[boitenette](https://github.com/Institut-du-Numerique-Responsable/boitenette)**: Boîte Nette spoort overbodige e-mails in uw mailbox op, verplaatst ze naar de prullenbak en toont de vrijgemaakte opslagruimte. Project in de ontwerpfase voor de Digital Cleanup Day, nog zonder code.
 
 ### Persoonsgegevens beschermen
 
@@ -156,7 +160,7 @@ Het **RGESN** (Référentiel général d'écoconception de services numériques)
 
 <br>
 
-Ja. U mag elk van de 25 openbare repository's gebruiken, wijzigen en verder verspreiden volgens de licentie die in de repository staat.
+Ja. U mag elk van de 26 openbare repository's gebruiken, wijzigen en verder verspreiden volgens de licentie die in de repository staat.
 </details>
 
-<sub>Lijst van repository's gecontroleerd op 19-12-2026.</sub>
+<sub>Lijst van repository's gecontroleerd op 20-12-2026.</sub>

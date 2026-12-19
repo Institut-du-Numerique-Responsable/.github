@@ -18,7 +18,7 @@
 
 El **Institut du Numérique Responsable (INR, Instituto de TI Responsable)** es una asociación francesa sin ánimo de lucro (loi 1901) creada en 2018. Con ISIT Belgique e ISIT Suisse forma la red europea de los Institutes for Sustainable IT (**ISIT**).
 
-Publicamos aquí **25 repositorios de código abierto**. Sus equipos encuentran en ellos lo necesario para escribir código sobrio, medir la energía y el carbono de un software, auditar un sitio web, diseñar una arquitectura responsable y redactar un contrato público.
+Publicamos aquí **26 repositorios de código abierto**. Sus equipos encuentran en ellos lo necesario para escribir código sobrio, medir la energía y el carbono de un software, auditar un sitio web, diseñar una arquitectura responsable y redactar un contrato público.
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
@@ -80,6 +80,10 @@ Adaptamos una misma base de reglas (RGESN, GR491, Opquast, RGAA) a cada asistent
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([sitio](https://es.wiki.isit-europe.org/nr/TI_Responsable)): fuentes del Wiki de la TI responsable, en cinco idiomas.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([sitio](https://sustainableit-tools.isit-europe.org/)): catálogo de herramientas de TI responsable.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([sitio](https://institut-du-numerique-responsable.github.io/charte_benr/)): carta de los voluntarios del INR.
+
+### Hacer limpieza digital
+
+- **[boitenette](https://github.com/Institut-du-Numerique-Responsable/boitenette)**: Boîte Nette localiza los correos inútiles de su buzón, los mueve a la papelera y muestra el espacio liberado. Proyecto en fase de diseño para el Digital Cleanup Day, todavía sin código.
 
 ### Proteger sus datos personales
 
@@ -156,7 +160,7 @@ El **RGESN** (Référentiel général d'écoconception de services numériques) 
 
 <br>
 
-Sí. Puede usar, modificar y redistribuir cada uno de los 25 repositorios públicos según la licencia indicada en el repositorio.
+Sí. Puede usar, modificar y redistribuir cada uno de los 26 repositorios públicos según la licencia indicada en el repositorio.
 </details>
 
-<sub>Lista de repositorios verificada el 19/12/2026.</sub>
+<sub>Lista de repositorios verificada el 20/12/2026.</sub>

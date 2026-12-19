@@ -18,7 +18,7 @@
 
 The **Institut du Numérique Responsable (INR, Institute for Sustainable IT)** is a French non-profit association (loi 1901) founded in 2018. With ISIT Belgium and ISIT Switzerland, it forms the European network of Institutes for Sustainable IT (**ISIT**).
 
-We publish **25 open source repositories** here. Your teams can use them to write frugal code, measure the energy and carbon of software, audit a website, design a sustainable architecture and draft a public procurement contract.
+We publish **26 open source repositories** here. Your teams can use them to write frugal code, measure the energy and carbon of software, audit a website, design a sustainable architecture and draft a public procurement contract.
 
 [institutnr.org](https://institutnr.org) · [isit-europe.org](https://isit-europe.org) · [isit-be.org](https://isit-be.org/) · [isit-ch.org](https://isit-ch.org) · [contact@institutnr.org](mailto:contact@institutnr.org)
 
@@ -80,6 +80,10 @@ We adapt one shared set of rules (RGESN, GR491, Opquast, RGAA) to each assistant
 - **[wiki-nr](https://github.com/Institut-du-Numerique-Responsable/wiki-nr)** ([site](https://en.wiki.isit-europe.org/nr/Sustainable_IT)): sources of the Sustainable IT Wiki, in five languages.
 - **[boite_a_outils](https://github.com/Institut-du-Numerique-Responsable/boite_a_outils)** ([site](https://sustainableit-tools.isit-europe.org/)): catalogue of sustainable IT tools.
 - **[charte_benr](https://github.com/Institut-du-Numerique-Responsable/charte_benr)** ([site](https://institut-du-numerique-responsable.github.io/charte_benr/)): charter for INR volunteers.
+
+### Clean up your digital life
+
+- **[boitenette](https://github.com/Institut-du-Numerique-Responsable/boitenette)**: Boîte Nette finds the useless emails in your mailbox, moves them to the trash and shows the space freed. Project at design stage for the Digital Cleanup Day, with no code yet.
 
 ### Protect your personal data
 
@@ -156,7 +160,7 @@ The **RGESN** (Référentiel général d'écoconception de services numériques)
 
 <br>
 
-Yes. You can use, modify and redistribute each of the 25 public repositories under the licence stated in the repository.
+Yes. You can use, modify and redistribute each of the 26 public repositories under the licence stated in the repository.
 </details>
 
-<sub>Repository list checked on 19 December 2026.</sub>
+<sub>Repository list checked on 20 December 2026.</sub>
