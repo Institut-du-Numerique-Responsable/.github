@@ -4,6 +4,8 @@
 
 Ce guide s'applique aux dépôts qui n'ont pas leur propre fichier `CONTRIBUTING.md`.
 
+> **Double authentification (2FA) obligatoire.** L'INR la demande à tous les membres et collaborateurs de ses dépôts, et la recommande à toute personne qui contribue. Activez-la sur votre compte GitHub : [mode d'emploi](https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
+
 ## Proposer un changement
 
 1. Cherchez une issue existante, ou ouvrez-en une pour décrire le problème ou l'idée.
@@ -30,6 +32,8 @@ Sans IA, écrivez « aucune ». Vous restez responsable du contenu que vous prop
 # Contributing to INR projects
 
 This guide applies to repositories that have no `CONTRIBUTING.md` of their own.
+
+> **Two-factor authentication (2FA) required.** The INR requires it from all members and collaborators of its repositories, and recommends it to everyone who contributes. Turn it on for your GitHub account: [instructions](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication).
 
 ## Proposing a change
 
