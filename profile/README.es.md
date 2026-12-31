@@ -134,6 +134,7 @@ Gracias a las personas que contribuyen, en especial a [@jpreisner](https://githu
 
 - **Seguir nuestro trabajo:** haga clic en *Follow* en la parte superior de esta página.
 - **Contribuir:** abra una *issue* o una *pull request* en el repositorio que prefiera.
+- **Proteger su cuenta:** la autenticación en dos fases (2FA) es obligatoria para los miembros y colaboradores de nuestros repositorios ([instrucciones](https://docs.github.com/es/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication)).
 - **Afiliarse o hacerse voluntario:** [institutnr.org](https://institutnr.org).
 - **Escribirnos:** [contact@institutnr.org](mailto:contact@institutnr.org).
 

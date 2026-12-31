@@ -134,6 +134,7 @@ Merci aux contributrices et contributeurs, en particulier [@jpreisner](https://g
 
 - **Suivre nos travaux :** cliquez sur *Follow* en haut de cette page.
 - **Contribuer :** ouvrez une *issue* ou une *pull request* dans le dépôt de votre choix.
+- **Sécuriser votre compte :** la double authentification (2FA) est obligatoire pour les membres et collaborateurs de nos dépôts ([mode d'emploi](https://docs.github.com/fr/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication)).
 - **Adhérer ou devenir bénévole :** [institutnr.org](https://institutnr.org).
 - **Nous écrire :** [contact@institutnr.org](mailto:contact@institutnr.org).
 
