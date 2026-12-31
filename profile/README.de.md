@@ -134,6 +134,7 @@ Danke an alle Mitwirkenden, insbesondere [@jpreisner](https://github.com/jpreisn
 
 - **Unsere Arbeit verfolgen:** Klicken Sie oben auf dieser Seite auf *Follow*.
 - **Beitragen:** Eröffnen Sie ein *Issue* oder einen *Pull Request* im Repository Ihrer Wahl.
+- **Ihr Konto absichern:** Die Zwei-Faktor-Authentifizierung (2FA) ist für Mitglieder und Mitwirkende mit Zugriff auf unsere Repositorys Pflicht ([Anleitung](https://docs.github.com/de/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication)).
 - **Mitglied werden oder sich ehrenamtlich engagieren:** [institutnr.org](https://institutnr.org).
 - **Uns schreiben:** [contact@institutnr.org](mailto:contact@institutnr.org).
 

@@ -134,6 +134,7 @@ Thank you to all contributors, in particular [@jpreisner](https://github.com/jpr
 
 - **Follow our work:** click *Follow* at the top of this page.
 - **Contribute:** open an *issue* or a *pull request* in the repository of your choice.
+- **Secure your account:** two-factor authentication (2FA) is required for members and collaborators of our repositories ([instructions](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication)).
 - **Join or volunteer:** [institutnr.org](https://institutnr.org).
 - **Write to us:** [contact@institutnr.org](mailto:contact@institutnr.org).
 

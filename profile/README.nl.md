@@ -134,6 +134,7 @@ Dank aan iedereen die bijdraagt, in het bijzonder [@jpreisner](https://github.co
 
 - **Ons werk volgen:** klik op *Follow* bovenaan deze pagina.
 - **Bijdragen:** open een *issue* of een *pull request* in de repository van uw keuze.
+- **Uw account beveiligen:** tweestapsverificatie (2FA) is verplicht voor leden en medewerkers van onze repository's ([handleiding, in het Engels](https://docs.github.com/en/authentication/securing-your-account-with-two-factor-authentication-2fa/configuring-two-factor-authentication)).
 - **Lid of vrijwilliger worden:** [institutnr.org](https://institutnr.org).
 - **Ons schrijven:** [contact@institutnr.org](mailto:contact@institutnr.org).
 
