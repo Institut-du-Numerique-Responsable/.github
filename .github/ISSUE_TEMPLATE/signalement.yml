@@ -1,0 +1,23 @@
+name: Signalement ou proposition / Report or proposal
+description: Erreur, idée ou résultat d'analyse. / Error, idea or analysis result.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Pour une vulnérabilité, n'ouvrez pas d'issue : suivez la politique de sécurité, onglet **Security**.
+        For a vulnerability, do not open an issue: follow the security policy, **Security** tab.
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Page ou fichier concerné, constat, résultat attendu, sources. / Page or file, finding, expected result, sources.
+    validations:
+      required: true
+  - type: input
+    id: ia
+    attributes:
+      label: IA utilisée pour préparer cette issue / AI used to prepare this issue
+      description: Outil et modèle avec sa version. Sans IA, écrivez « aucune ». / Tool and model with its version. If you used no AI, write "none".
+      placeholder: Claude Code, Claude Opus 5.6
+    validations:
+      required: true
