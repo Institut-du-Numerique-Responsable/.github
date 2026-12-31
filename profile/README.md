@@ -32,7 +32,7 @@ Nous publions ici **26 dépôts open source**. Vos équipes y trouvent de quoi �
 | Rédiger une déclaration d'accessibilité RGAA | [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | Repérer le gaspillage d'une application en production | [perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel) |
 | Estimer l'impact d'une IA générative | [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) |
-| Mesurer la consommation d'un serveur | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) |
+| Mesurer la consommation d'un processeur sous Linux | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) |
 | Concevoir une architecture sobre | [architecture-informatique-responsable](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable) |
 | Évaluer la maturité de votre organisation | [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) |
 | Rédiger un marché public numérique responsable | [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) |
@@ -60,7 +60,7 @@ Nous adaptons un même socle de règles (RGESN, GR491, Opquast, RGAA) à chaque 
 - **[perf-sentinel-simulation-lab](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab)** : laboratoire Kubernetes local qui valide Perf Sentinel avant chaque version.
 - **[eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia)** : calcule le carbone, l'énergie, l'eau et les ressources abiotiques d'une IA générative.
 - **[Energy-Languages](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages)** ([site](https://institut-du-numerique-responsable.github.io/Energy-Languages/)) : compare la consommation d'énergie des langages de programmation.
-- **[CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL)** : estime la consommation et l'empreinte carbone d'un serveur Linux.
+- **[CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL)** ([site](https://institut-du-numerique-responsable.github.io/CO2_RAPL/)) : mesure la puissance du processeur sous Linux et estime ses émissions de CO₂.
 - **[myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact)** ([site](https://myimpact.isit-europe.org/)) : calculatrice de vos impacts numériques personnels.
 
 ### Auditer et piloter

@@ -32,7 +32,7 @@ Wij publiceren hier **26 open source-repository's**. Uw teams vinden er wat ze n
 | Een toegankelijkheidsverklaring opstellen volgens het RGAA (het Franse toegankelijkheidskader) | [claude_skill_accessibilite](https://github.com/Institut-du-Numerique-Responsable/claude_skill_accessibilite) |
 | Verspilling opsporen in een applicatie in productie | [perf-sentinel](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel) |
 | De impact van generatieve AI schatten | [eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia) |
-| Het verbruik van een server meten | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) |
+| Het verbruik van een processor onder Linux meten | [CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL) |
 | Een zuinige architectuur ontwerpen | [architecture-informatique-responsable](https://github.com/Institut-du-Numerique-Responsable/architecture-informatique-responsable) |
 | De maturiteit van uw organisatie beoordelen | [GPC-ONR](https://github.com/Institut-du-Numerique-Responsable/GPC-ONR) |
 | Een overheidsopdracht voor duurzame IT opstellen | [clausier_nr_v2](https://github.com/Institut-du-Numerique-Responsable/clausier_nr_v2) |
@@ -60,7 +60,7 @@ Wij passen één gemeenschappelijke set regels (RGESN, GR491, Opquast, RGAA) aan
 - **[perf-sentinel-simulation-lab](https://github.com/Institut-du-Numerique-Responsable/perf-sentinel-simulation-lab)**: lokaal Kubernetes-lab dat Perf Sentinel valideert vóór elke versie.
 - **[eval_impact_ia](https://github.com/Institut-du-Numerique-Responsable/eval_impact_ia)**: berekent de CO₂, de energie, het water en de abiotische grondstoffen van generatieve AI.
 - **[Energy-Languages](https://github.com/Institut-du-Numerique-Responsable/Energy-Languages)** ([site](https://institut-du-numerique-responsable.github.io/Energy-Languages/)): vergelijkt het energieverbruik van programmeertalen.
-- **[CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL)**: schat het verbruik en de CO₂-voetafdruk van een Linux-server.
+- **[CO2_RAPL](https://github.com/Institut-du-Numerique-Responsable/CO2_RAPL)** ([site](https://institut-du-numerique-responsable.github.io/CO2_RAPL/en/)): meet het vermogen van de processor onder Linux en schat de CO₂-uitstoot ervan.
 - **[myimpact](https://github.com/Institut-du-Numerique-Responsable/myimpact)** ([site](https://myimpact.isit-europe.org/)): rekentool voor uw persoonlijke digitale impact.
 
 ### Auditen en sturen
